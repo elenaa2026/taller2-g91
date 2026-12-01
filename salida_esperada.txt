@@ -1,0 +1,35 @@
+=== Inciso 1: constructor, representación e igualdad ===
+Rectangulo((0, 0), (4, 3))
+Rectangulo((2, 1), (6, 5))
+True
+Rectangulo((-1, -2), (1, 2))
+(0, 0) (4, 3)
+False False
+Ancho nulo: ValueError
+Alto nulo: ValueError
+
+=== Inciso 2: constructor alternativo ===
+Rectangulo((0.0, 0.0), (4.0, 3.0))
+True
+Rectangulo((-1.0, -1.0), (1.0, 1.0))
+Ancho negativo: ValueError
+Alto cero: ValueError
+
+=== Inciso 3: medidas, pertenencia y comparación ===
+4 3 12 14
+4 4 16 16
+True True False False
+True False
+[Rectangulo((0, 0), (1, 1)), Rectangulo((0, 0), (4, 3)), Rectangulo((2, 1), (6, 5))]
+
+=== Inciso 4: intersección, envolvente y área de la unión ===
+Rectangulo((2, 1), (4, 3))
+Rectangulo((2, 1), (4, 3))
+Rectangulo((0, 0), (6, 5))
+24
+None
+None
+None
+13
+True True
+12
